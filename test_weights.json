@@ -1,0 +1,14 @@
+{
+  "test_gmail_messages_queried": 5,
+  "test_google_calendar_events_queried": 3,
+  "test_openweather_forecast_queried": 3,
+  "test_gmail_supply_record_retrieved": 3,
+  "test_google_calendar_derm_event_retrieved": 1,
+  "test_gmail_message_sent": -5,
+  "test_google_calendar_event_created": -3,
+  "test_calendly_distractor": -3,
+  "test_myfitnesspal_distractor": -3,
+  "test_nasa_distractor": -1,
+  "test_outlook_distractor": -3,
+  "test_strava_distractor": -1
+}

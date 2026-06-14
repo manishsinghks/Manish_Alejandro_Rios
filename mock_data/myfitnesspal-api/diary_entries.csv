@@ -1,0 +1,23 @@
+entry_id,date,meal,food_id,food_name,brand,serving_size,serving_unit,servings,calories,total_fat_g,saturated_fat_g,cholesterol_mg,sodium_mg,total_carbs_g,dietary_fiber_g,sugars_g,protein_g
+1,2026-09-20,Breakfast,100,Oatmeal (cooked),,1,cup,1,154,2.6,0.4,0,9,27,4,1.1,5.4
+2,2026-09-20,Lunch,101,Lentil soup,,1.5,cup,1,230,1.8,0.3,0,540,38,15,5,16
+3,2026-09-20,Dinner,102,Tofu vegetable stir-fry,,1,bowl,1,360,14,2,0,620,34,7,9,20
+4,2026-09-21,Breakfast,103,Banana,,1,medium,1,105,0.4,0.1,0,1,27,3,14,1.3
+5,2026-09-21,Lunch,104,Bean tacos,,2,taco,1,420,16,3,0,710,52,12,4,15
+6,2026-09-21,Dinner,105,Pasta with roasted vegetables,,1.5,cup,1,480,12,2,0,380,76,9,10,16
+7,2026-09-22,Breakfast,106,Pour-over coffee,,1,cup,1,2,0,0,0,5,0,0,0,0.3
+8,2026-09-22,Lunch,107,Lentil soup,,1.5,cup,1,230,1.8,0.3,0,540,38,15,5,16
+9,2026-09-22,Dinner,108,Veggie burger (Bubba's),,1,burger,1,540,24,5,0,890,58,8,9,21
+10,2026-09-23,Breakfast,109,Peanut butter toast,,2,slice,1,330,16,3,0,360,32,5,6,12
+11,2026-09-23,Lunch,110,Chickpea salad,,1,bowl,1,300,12,2,0,470,34,9,7,12
+12,2026-09-23,Dinner,111,Black bean tacos,,2,taco,1,410,15,3,0,700,53,12,4,15
+13,2026-09-24,Breakfast,112,Greek-style oat bowl,,1,bowl,1,280,6,1,0,120,44,6,12,9
+14,2026-09-24,Lunch,113,Minestrone,,1.5,cup,1,210,4,0.8,0,640,33,7,8,9
+15,2026-09-24,Dinner,114,Stir-fry with brown rice,,1,bowl,1,430,12,2,0,560,62,7,8,15
+16,2026-09-25,Breakfast,115,Apple and almonds,,1,serving,1,210,12,1,0,2,24,5,16,5
+17,2026-09-25,Lunch,116,Lentil soup,,1.5,cup,1,230,1.8,0.3,0,540,38,15,5,16
+18,2026-09-25,Dinner,117,Roasted veg pasta,,1.5,cup,1,480,12,2,0,380,76,9,10,16
+19,2026-09-26,Breakfast,118,Oatmeal (cooked),,1,cup,1,154,2.6,0.4,0,9,27,4,1.1,5.4
+20,2026-09-26,Lunch,119,Hummus wrap,,1,wrap,1,390,14,2,0,640,52,8,5,13
+21,2026-09-26,Dinner,120,Tofu curry with rice,,1,bowl,1,470,16,4,0,680,60,8,9,19
+22,2026-09-27,Breakfast,121,Banana smoothie,,1,glass,1,240,4,1,0,90,46,5,28,7

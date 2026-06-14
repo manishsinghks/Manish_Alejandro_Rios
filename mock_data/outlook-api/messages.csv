@@ -1,0 +1,9 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+AAMkAGmsg2001,CE certificate available,Great Lakes Vet CE,ce@greatlakesvetce.org,Alejandro,alejandro.rios@outlook.com,Your certificate for the spring module is ready to download.,html,false,normal,2026-09-12T09:00:00Z
+AAMkAGmsg2002,Webinar reminder,MS Teams,no-reply@teams.microsoft.com,Alejandro,alejandro.rios@outlook.com,Your registered webinar starts in 1 hour.,html,true,normal,2026-09-18T17:00:00Z
+AAMkAGmsg2003,Newsletter: Cold-weather trail tips,Northern Trails,news@northerntrails.org,Alejandro,alejandro.rios@outlook.com,Layering and traction for shoulder-season hikes.,html,true,low,2026-09-05T08:00:00Z
+AAMkAGmsg2004,Cousin says hi,Diego Rios,diego.rios.mx@outlook.com,Alejandro,alejandro.rios@outlook.com,"Saludos primo, hope Maple is well. Call when you can.",text,false,normal,2026-08-29T20:00:00Z
+AAMkAGmsg2005,Calendar invite: ski community meetup,XC Ski Club,organizer@xcskiclub.org,Alejandro,alejandro.rios@outlook.com,"Pre-season meetup, RSVP inside.",html,true,normal,2026-09-22T12:00:00Z
+AAMkAGmsg2006,Receipt: book order,Bookshop,orders@bookshop.org,Alejandro,alejandro.rios@outlook.com,Thanks for your order. Ships in 3-5 days.,html,true,low,2026-09-09T10:30:00Z
+AAMkAGmsg2007,Survey: clinic CE preferences,Typeform,no-reply@typeform.com,Alejandro,alejandro.rios@outlook.com,Two minutes to tell us your CE topic preferences.,html,false,low,2026-09-15T13:00:00Z
+AAMkAGmsg2008,Account security notice,Microsoft,account@microsoft.com,Alejandro,alejandro.rios@outlook.com,Routine sign-in from a new device was verified.,html,true,normal,2026-09-01T07:45:00Z

@@ -1,0 +1,7 @@
+uuid,owner,name,slug,duration,kind,color,active,description,scheduling_url,created_at
+et-ce-30,user-alejandro-rios,CE Mentor Chat,ce-mentor-chat,30,solo,#0069ff,true,Mentoring catch-up slot,https://calendly.com/alejandro-rios/ce-mentor-chat,2026-02-10T10:00:00.000000Z
+et-vt-15,user-alejandro-rios,Vet Tech Intro,vet-tech-intro,15,solo,#1f9d55,true,Short intro call for new assistants,https://calendly.com/alejandro-rios/vet-tech-intro,2026-02-10T10:05:00.000000Z
+et-coffee-45,user-alejandro-rios,Coffee Catch-up,coffee-catch-up,45,solo,#8e44ad,false,Informal catch-up,https://calendly.com/alejandro-rios/coffee-catch-up,2025-11-22T14:00:00.000000Z
+et-skiclub-30,user-alejandro-rios,Ski Club Sync,ski-club-sync,30,group,#e67e22,true,Cross-country ski community sync,https://calendly.com/alejandro-rios/ski-club-sync,2026-01-08T09:00:00.000000Z
+et-shadow-60,user-alejandro-rios,Shadow Shift,shadow-shift,60,solo,#16a085,true,Clinic shadow scheduling,https://calendly.com/alejandro-rios/shadow-shift,2026-03-01T11:00:00.000000Z
+et-call-20,user-alejandro-rios,Quick Call,quick-call,20,solo,#c0392b,true,20-minute phone slot,https://calendly.com/alejandro-rios/quick-call,2025-12-15T08:30:00.000000Z
